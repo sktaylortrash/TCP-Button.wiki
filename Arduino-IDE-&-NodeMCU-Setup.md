@@ -22,6 +22,16 @@
 
 ![Imgur](https://i.imgur.com/HNUDIiA.jpg)
 
-## 4: Selecting the ESP8266 Arduino Board
+## 4: Installing & Connecting the NodeMCU
+> The boards I used have a built in serial programmer with the CH340G chipset. So serial drivers must be installed
+* Download the appropriate drivers from [https://github.com/nodemcu/nodemcu-devkit/tree/master/Drivers](https://github.com/nodemcu/nodemcu-devkit/tree/master/Drivers)
+* Extract and install as appropriate for your operating system
+* Plug the board into your computer using a standard USB-A --> Mini-USB cable 
+* Confirm the drivers have been installed and note the COM Port that was assigned by looking in Device Manager
+![Imgur](https://i.imgur.com/FxhSxJP.jpg)
+
+## 5: Selecting the ESP8266 Arduino Board
 * Select; 'Tools' -> 'Board:(Your current board selection)' -> NodeMCU 1.0 (ESP-12E Module)
 * Select; 'Tools' -> 'Flash Size:(Default selection)' -> 4M (1M SPIFFS)
+* Select; 'Tools' -> 'Port' -> COMx (Where x is the port you noted in Device Manager)
+![Imgur](https://i.imgur.com/uZvEdNF.jpg)
