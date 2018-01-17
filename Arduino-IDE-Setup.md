@@ -21,3 +21,7 @@
 * Click close.
 
 ![Imgur](https://i.imgur.com/HNUDIiA.jpg)
+
+## 4: Selecting the ESP8266 Arduino Board
+* Select; 'Tools' -> 'Board:(Your current board selection)' -> NodeMCU 1.0 (ESP-12E Module)
+* Select; 'Tools' -> 'Flash Size:(Default selection)' -> 4M (1M SPIFFS)
