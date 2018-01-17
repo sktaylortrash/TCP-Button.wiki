@@ -12,4 +12,4 @@
   * https://github.com/esp8266/Arduino/releases/download/2.4.0-rc2/package_esp8266com_index.json
     * We are using the release candidate branch as the current release branch doesn't incorporate a fix for the [Krack Attack](https://www.krackattacks.com/) for WPA2
 * Click 'Ok'
-![](https://user-images.githubusercontent.com/23568795/35067344-39c68e34-fb99-11e7-9858-e0e12b72784b.jpg)
+![](https://raw.githubusercontent.com/sktaylortrash/TCP-Button/master/docs/BoardsManager.jpg)
