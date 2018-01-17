@@ -10,7 +10,7 @@
 * Select; 'File' -> 'Preferences'.
 * From 'Settings' Tab enter the following URL into the 'Additional Boards Manager URLs:' Text box. 
   * https://github.com/esp8266/Arduino/releases/download/2.4.0-rc2/package_esp8266com_index.json
-    * We are using the release candidate branch as the current release branch doesn't incorporate a fix for the [Krack Attack](https://www.krackattacks.com/) for WPA2
+    * We are using the release candidate branch as the current stable branch doesn't incorporate a fix for the [Krack Attack](https://www.krackattacks.com/) for WPA2
 * Click 'Ok'
 
 ![Imgur](https://i.imgur.com/WoN5vCF.jpg)
