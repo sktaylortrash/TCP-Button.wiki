@@ -12,4 +12,12 @@
   * https://github.com/esp8266/Arduino/releases/download/2.4.0-rc2/package_esp8266com_index.json
     * We are using the release candidate branch as the current release branch doesn't incorporate a fix for the [Krack Attack](https://www.krackattacks.com/) for WPA2
 * Click 'Ok'
-![](https://raw.githubusercontent.com/sktaylortrash/TCP-Button/master/docs/BoardsManager.jpg)
+
+![Imgur](https://i.imgur.com/WoN5vCF.jpg)
+
+## 3: Install the ESP8266 Board definition
+* Select; 'Tools' -> 'Board:(Your current board selection)' -> 'Boards Manager...'
+* From the 'Boards Manager' Dialogue, locate the entry for ESP8266 by ESP8266 Community (it was right at the bottom for me) and select 'Install' (the button on the right). At the time of writing v2.4.0-rc2 is what was used. Note: It may take some time, there is a lot to download.
+* Click close.
+
+![Imgur](https://i.imgur.com/HNUDIiA.jpg)
