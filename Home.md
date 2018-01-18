@@ -21,4 +21,7 @@ All testing was performed with NodeMCU development boards V2 but should be repro
 
 3. Power Supply: Most sources seem to indicate that a NodeMCU board will run off a micro-usb power source of 1.0 amp. I would recommend at least 1.5 amp.  So basically any reasonably modern cellphone charger, that's not an Apple product.
 
-4. Solderless breadboard: This is optional but if you don't want to solder things or you want to build a test unit on a table then these are invaluable. All of my prototyping including with in electrical boxes with the decora switches made us of them. [http://amzn.to/2mSfIiP](http://amzn.to/2mSfIiP) ![Imgur](https://i.imgur.com/DZXL2vY.png) ![Imgur](https://i.imgur.com/KKz7Eps.png)
+4. Solderless breadboard: This is optional but if you don't want to solder things or you want to build a test unit on a table then these are invaluable. All of my prototyping including within electrical boxes with the decora switches made use of them. [http://amzn.to/2mSfIiP](http://amzn.to/2mSfIiP) ![Imgur](https://i.imgur.com/DZXL2vY.png) ![Imgur](https://i.imgur.com/KKz7Eps.png)
+
+5. Dupont Wires: Again Optional. These wire have 2 types of ends male and female. Male ends will plug directly into a breadboard and female ends will fit over the pins on the NodeMCU. [http://amzn.to/2FR5erT](http://amzn.to/2FR5erT)
+![Imgur](https://i.imgur.com/VAZDAwT.png)
