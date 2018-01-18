@@ -11,7 +11,7 @@ All testing was performed with NodeMCU development boards V2 but should be repro
 
 1. ESP8266 based device: The offical Amica produced NodeMCU V2 as pictured was used for all testing: [http://amzn.to/2mUXJZh](http://amzn.to/2mUXJZh)
 
-[![Imgur](https://i.imgur.com/NAeLlJM.png)![Imgur](https://i.imgur.com/IzlJZnr.png)](http://amzn.to/2mUXJZh){:target="_blank"}
+[![Imgur](https://i.imgur.com/NAeLlJM.png)![Imgur](https://i.imgur.com/IzlJZnr.png)](http://amzn.to/2mUXJZh)
 > I have also heard good things about the Geekcreit unit from Banggood.com: http://bit.ly/2DqFqFG
 
 2. Momentary Push Button: This is not a switch in the traditional sense that it flips to an on/off position but rather a button.
