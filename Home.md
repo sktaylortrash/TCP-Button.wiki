@@ -19,3 +19,6 @@ All testing was performed with NodeMCU development boards V2 but should be repro
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/_QJgYJfNKRI/0.jpg)](http://www.youtube.com/watch?v=_QJgYJfNKRI "Decora Style paddle switch conversion to momentary button action")
     2. If you wanted to build some buttons into a desktop or bedside table surface smaller more decorative buttons could be used. Like these: http://amzn.to/2FPz3sZ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[![Imgur](https://i.imgur.com/nevmru4.png)](http://amzn.to/2FPz3sZ)
 
+3. Power Supply: Most sources seem to indicate that a NodeMCU board will run off a micro-usb power source of 1.0 amp. I would recommend at least 1.5 amp.  So basically any reasonably modern cellphone charger, that's not an Apple product.
+
+4. Solderless breadboard: This is optional but if you don't want to solder things or you want to build a test unit on a table then these are invaluable. All of my prototyping including with in electrical boxes with the decora switches made us of them. [http://amzn.to/2mSfIiP](http://amzn.to/2mSfIiP) ![Imgur](https://i.imgur.com/HYspemO.png) ![Imgur](https://i.imgur.com/PdR4xlx.png)
