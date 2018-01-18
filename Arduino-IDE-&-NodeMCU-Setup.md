@@ -22,7 +22,14 @@
 
 ![Imgur](https://i.imgur.com/HNUDIiA.jpg)
 
-## 4: Installing & Connecting the NodeMCU
+## 4: Installing ESP8266 filesystem uploader (SPIFFS)
+> The ESP8266 microcontroller has an onboard flash storage area of 1-4Mb we will store our config files and web page data there
+* Download the current release of the tool from [https://github.com/esp8266/arduino-esp8266fs-plugin/releases/latest](https://github.com/esp8266/arduino-esp8266fs-plugin/releases/latest)
+* In your Arduino sketchbook directory, create tools directory if it doesn't exist yet. (ie. C:\Users\\<UserName\>\Documents\Arduino\tools\)
+* Unpack the tool into tools directory (ie. C:\Users\\<UserName\>\Documents\Arduino\tools\esp8266fs.jar).
+* Restart Arduino IDE.
+
+## 5: Installing & Connecting the NodeMCU
 > The boards I used have a built in serial programmer with the CH340G chipset. So serial drivers must be installed
 * Download the appropriate drivers from [https://github.com/nodemcu/nodemcu-devkit/tree/master/Drivers](https://github.com/nodemcu/nodemcu-devkit/tree/master/Drivers)
 * Extract and install as appropriate for your operating system
@@ -30,7 +37,7 @@
 * Confirm the drivers have been installed and note the COM Port that was assigned by looking in Device Manager
 ![Imgur](https://i.imgur.com/FxhSxJP.jpg)
 
-## 5: Selecting the ESP8266 Arduino Board
+## 6: Selecting the ESP8266 Arduino Board
 * Select; 'Tools' -> 'Board:(Your current board selection)' -> NodeMCU 1.0 (ESP-12E Module)
 * Select; 'Tools' -> 'Flash Size:(Default selection)' -> 4M (1M SPIFFS)
 * Select; 'Tools' -> 'Port' -> COMx (Where x is the port you noted in Device Manager)
