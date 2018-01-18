@@ -45,5 +45,9 @@ This File defines the settings needed to communicate with your local implementat
 * fngrprnt - This is the fingerprint or thumbprint of your SSL certificate ie. "2d 55 4b dc 65 fa a7 4a a7 c0 28 52 13 85 6e 74 11 75 f0 6f"
   * To find it in Chrome
 ``` 
-Go to the Three Dots Menu -> More Tools -> Developer Tools, then click on the Security Tab. This will give you a Security Overview with a View Certificate Button. The windows certificate viewer will open. Click the Details tab. Scroll down to the field called Thumbprint. Copy and paste the value there making sure you keep the spaces
+Go to the Three Dots Menu -> More Tools -> Developer Tools, then click on the Security Tab. 
+This will give you a Security Overview with a View Certificate Button. 
+Click it and the windows certificate viewer will open. 
+Click the Details tab. Scroll down to the field called Thumbprint. 
+Copy and paste the value there making sure you keep the spaces
 ```
