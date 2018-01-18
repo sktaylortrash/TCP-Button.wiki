@@ -6,7 +6,7 @@
 
 ## Editing the config files
 
-The settings are defined by two JSON files: config.json and tcp.json
+The settings are defined by two JSON files: config.json and tcp.json they are located in the DATA directory
 > **config.json** contains the settings fir accessing your network ie. Wifi credentials and ip settings
 
 > **tcp.json** contains the settings for interfacing with the API presented by the [TCPLightingWebInterface](https://github.com/bren1818/TCPLightingWebInterface)
