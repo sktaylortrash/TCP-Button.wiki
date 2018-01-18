@@ -24,39 +24,9 @@ This file is relatively self explanatory. Edit the entries to match your local n
 * sn - subnet mask.  In most home networks this will be 255, 255, 255, 0 - you can confirm this by checking another host on your network
 * ns - name server, or DNS server
 
-```
-{
-  "ssid": "WIFI-Network-Name",
-  "password": "WIFI-Password",
-  "localhost": "HOSTNAME-Of-Device",
-  "ip": [
-    172,
-    16,
-    33,
-    152
-  ],
-"gw": [
-    172,
-    16,
-    33,
-    253
-  ],
-  "sn": [
-    255,
-    255,
-    255,
-    0
-  ],
-  "ns": [
-    172,
-    16,
-    33,
-    4
-  ]
-}
-```
 
 ### tcp.json
+This File defines the settings 
 ```
 {
   "tcphost": "lighting.local",
