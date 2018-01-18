@@ -18,7 +18,11 @@ This file is relatively self explanatory. Edit the entries to match your local n
 * ssid -  name of your wifi network
 * password - password of your wifi network
 * localhost - These units provide mDNS services so if you have bonjour installed on your PC you would be able to access the devices by using the url **localhost**.local
-
+> ip, gw, sn & ns are stored in arrays so are comma separated rather the common period deliminated that you would usually see. As such for simplicity and to remind you of this they are in the example listed on 4 separate lines but could also be entered in the config file like 172, 168, 100, 101
+* ip - static ip of device
+* gw - default gateway - usually your firewall
+* sn - subnet mask.  In most home networks this will be 255, 255, 255, 0 - you can confirm this by checking another host on your network
+* ns - name server, or DNS server
 
 ```
 {
