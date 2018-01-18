@@ -17,7 +17,5 @@ All testing was performed with NodeMCU development boards V2 but should be repro
 2. Momentary Push Button: This is not a switch in the traditional sense that it flips to an on/off position but rather a button.
     1. For consistency of look as all my home switches are of the decora style I followed the instructions in this video
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/_QJgYJfNKRI/0.jpg)](http://www.youtube.com/watch?v=_QJgYJfNKRI "Decora Style paddle switch conversion to momentary button action")
-    2. If you wanted to build some buttons into a desktop or bedside table surface smaller more decorative buttons could be used. Like these: http://amzn.to/2FPz3sZ
-
-[![Imgur](https://i.imgur.com/nevmru4.png)](http://amzn.to/2FPz3sZ)
+    2. If you wanted to build some buttons into a desktop or bedside table surface smaller more decorative buttons could be used. Like these: http://amzn.to/2FPz3sZ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[![Imgur](https://i.imgur.com/nevmru4.png)](http://amzn.to/2FPz3sZ)
 
