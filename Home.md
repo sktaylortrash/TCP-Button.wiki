@@ -25,3 +25,5 @@ All testing was performed with NodeMCU development boards V2 but should be repro
 
 5. Dupont Wires: Again Optional. These wire have 2 types of ends male and female. Male ends will plug directly into a breadboard and female ends will fit over the pins on the NodeMCU. [http://amzn.to/2FR5erT](http://amzn.to/2FR5erT)
 ![Imgur](https://i.imgur.com/VAZDAwT.png)
+
+6. Enclosure: What kind of enclosure you use will greatly depend on where you intend to mount the button and controller.
