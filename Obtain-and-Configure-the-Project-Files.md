@@ -42,4 +42,8 @@ This File defines the settings needed to communicate with your local implementat
   * Accepted values **Device**, **Room** or **Scene**
 * dvcid2 - Mandatory - This number is most easily visible in the IFTTT query builder of your TCPLightingWebInterface
 * fwUrlBase - hostname of server containing Firmware updates - this feature is disabled by default
-* fngrprnt -  "2d 55 4b dc 65 fa a7 4a a7 d0 28 52 03 85 6e 74 11 75 f0 6f"  
+* fngrprnt - This is the fingerprint or thumbprint of your SSL certificate ie. "2d 55 4b dc 65 fa a7 4a a7 c0 28 52 13 85 6e 74 11 75 f0 6f"
+  * To find it in Chrome
+``` 
+Go to the Three Dots Menu -> More Tools -> Developer Tools, then click on the Security Tab. This will give you a Security Overview with a View Certificate Button. The windows certificate viewer will open. Click the Details tab. Scroll down to the field called Thumbprint. Copy and paste the value there making sure you keep the spaces
+```
