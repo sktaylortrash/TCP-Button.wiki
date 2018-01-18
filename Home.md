@@ -1,4 +1,5 @@
-# Make your own remote switches for TCP Connected bulbs
+![Imgur](https://i.imgur.com/021hTHZ.jpg)
+# DIY remote switches
 ## 1 or 2 device switches connected through an esp8266 microcontroller
 
 > Controls lights managed with https://github.com/bren1818/TCPLightingWebInterface
