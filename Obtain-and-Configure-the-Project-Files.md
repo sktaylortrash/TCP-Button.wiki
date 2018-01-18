@@ -26,20 +26,20 @@ This file is relatively self explanatory. Edit the entries to match your local n
 
 
 ### tcp.json
-This File defines the settings 
-```
-{
-  "tcphost": "lighting.local",
-  "port": 443,
-  "bttnNm": "Button",
-  "NdMdl": "2BTN",
-  "dvcnm1": "Living Room",
-  "dvctyp1": "Room",
-  "dvcid1": 2147483643,
-  "dvcnm2": "Lamp",
-  "dvctyp2": "Device",
-  "dvcid2": 216773570733536747,
-  "fwUrlBase": "http://lighting.local/firmware/", (hostname of server containing Firmware updates),
-  "fngrprnt": "2d 55 4b dc 65 fa a7 4a a7 d0 28 52 03 85 6e 74 11 75 f0 6f"  
-}
-```
+This File defines the settings needed to communicate with your local implementation of [TCPLightingWebInterface](https://github.com/bren1818/TCPLightingWebInterface)
+* tcphost - Hostname or ip address of your TCPLightingWebInterface box
+* port - Usually 443 unless you are running on a non-standard port
+* bttnNm - Display only used in web interface
+* NdMdl - Mandatory - needed to define whether you are setting up a 1 or 2 button device
+  * Accepted values **BTN** or **2BTN**
+* dvcnm1 - Display Only - used to identify device in web interface
+* dvctyp1 - Mandatory - used to identify what type of item you intend to control
+  * Accepted values **Device**, **Room** or **Scene**
+* dvcid1 - Mandatory - This number is most easily visible in the IFTTT query builder of your TCPLightingWebInterface
+> The fields ending in 2 are only relevant for a 2 button implementation
+* dvcnm2  - Display Only - used to identify device in web interface
+* dvctyp2 - Mandatory - used to identify what type of item you intend to control
+  * Accepted values **Device**, **Room** or **Scene**
+* dvcid2 - Mandatory - This number is most easily visible in the IFTTT query builder of your TCPLightingWebInterface
+* fwUrlBase - hostname of server containing Firmware updates - this feature is disabled by default
+* fngrprnt -  "2d 55 4b dc 65 fa a7 4a a7 d0 28 52 03 85 6e 74 11 75 f0 6f"  
