@@ -16,3 +16,4 @@
 * You can now upload the sketch by going to the Sketch menu and then choosing Upload
   * The sketch will compile and upload this will take several minutes. Once complete you should see similar output in the serial monitor as below
     * ![Imgur](https://i.imgur.com/F85uPie.png)
+* The web interface should now be available at the IP address you specified
