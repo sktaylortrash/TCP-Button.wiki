@@ -13,3 +13,6 @@
 * The NodeMCU needs to be placed in programming mode 
   * This is done by holding down the FLASH button and then pressing and releasing the RST button. If you have the serial monitor open you will see a string of garbage similar to the image below.
     * ![Imgur](https://i.imgur.com/FixR0tc.png)
+* You can now upload the sketch by going to the Sketch menu and then choosing Upload
+  * The sketch will compile and upload this will take several minutes. Once complete you should see similar output in the serial monitor as below
+    * ![Imgur](https://i.imgur.com/F85uPie.png)
