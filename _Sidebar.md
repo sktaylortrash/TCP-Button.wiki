@@ -4,3 +4,5 @@
 * [Obtain and Configure the Files](https://github.com/sktaylortrash/TCP-Button/wiki/Obtain-and-Configure-the-Project-Files)
 * [Uploading to the NodeMCU](https://github.com/sktaylortrash/TCP-Button/wiki/Uploading-to-the-NodeMCU)
 * [Confirming Configuration](https://github.com/sktaylortrash/TCP-Button/wiki/Confirming-Configuration)
+* [Wiring Buttons](https://github.com/sktaylortrash/TCP-Button/wiki/Wiring-Buttons)
+* [Extra Bits-n-Bobs](https://github.com/sktaylortrash/TCP-Button/wiki/Extra-Bit-n-Bobs)
