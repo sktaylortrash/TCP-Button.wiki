@@ -29,7 +29,21 @@
 * Unpack the tool into tools directory (ie. C:\Users\\<UserName\>\Documents\Arduino\tools\esp8266fs.jar).
 * Restart Arduino IDE.
 
-## 5: Installing & Connecting the NodeMCU
+## 5: Required Library installations
+> This firmware requires 3 additional libraries to be installed. Each has a slightly different installation method. 
+### ArdiunoJSON
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/GUTpaY1YaXo/0.jpg)](http://www.youtube.com/watch?v=GUTpaY1YaXo "How to install ArduinoJson")
+### Bounce2
+**DOWNLOAD**
+Download the latest version (version 2) here : https://github.com/thomasfredericks/Bounce2/archive/master.zip
+**INSTALL/IMPORT**
+* From the menu choose Sketch -> Include Library -> Add .zip Library
+* Browse to where you downloaded the file above and click Open
+  * ![Imgur](https://i.imgur.com/kHUB4In.png)
+### SimpleTimer
+Follow the instructions as provided by the author [http://playground.arduino.cc/Code/SimpleTimer#Download](http://playground.arduino.cc/Code/SimpleTimer#Download)
+
+## 6: Installing & Connecting the NodeMCU
 > The boards I used have a built in serial programmer with the CH340G chipset. So serial drivers must be installed
 * Download the appropriate drivers from [https://github.com/nodemcu/nodemcu-devkit/tree/master/Drivers](https://github.com/nodemcu/nodemcu-devkit/tree/master/Drivers)
 * Extract and install as appropriate for your operating system
@@ -37,7 +51,7 @@
 * Confirm the drivers have been installed and note the COM Port that was assigned by looking in Device Manager
 ![Imgur](https://i.imgur.com/FxhSxJP.jpg)
 
-## 6: Selecting the ESP8266 Arduino Board
+## 7: Selecting the ESP8266 Arduino Board
 * Select; 'Tools' -> 'Board:(Your current board selection)' -> NodeMCU 1.0 (ESP-12E Module)
 * Select; 'Tools' -> 'Flash Size:(Default selection)' -> 4M (1M SPIFFS)
 * Select; 'Tools' -> 'Port' -> COMx (Where x is the port you noted in Device Manager)
