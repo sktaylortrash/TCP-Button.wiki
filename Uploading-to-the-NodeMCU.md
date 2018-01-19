@@ -11,3 +11,5 @@
 ## Sketch upload
 > The Arduino IDE very conveniently includes a serial monitor to see the output from the esp8266 module. It can be launched from the Tools menu and selecting Serial Monitor
 * The NodeMCU needs to be placed in programming mode 
+  * This is done by holding down the FLASH button and then pressing and releasing the RST button. If you have the serial monitor open you will see a string of garbage similar to the image below.
+    * ![Imgur](https://i.imgur.com/FixR0tc.png)
