@@ -3,3 +3,4 @@
 * [Arduino IDE & NodeMCU Setup](https://github.com/sktaylortrash/TCP-Button/wiki/Arduino-IDE-&-NodeMCU-Setup)
 * [Obtain and Configure the Files](https://github.com/sktaylortrash/TCP-Button/wiki/Obtain-and-Configure-the-Project-Files)
 * [Uploading to the NodeMCU](https://github.com/sktaylortrash/TCP-Button/wiki/Uploading-to-the-NodeMCU)
+* [Confirming Configuration](https://github.com/sktaylortrash/TCP-Button/wiki/Confirming-Configuration)
