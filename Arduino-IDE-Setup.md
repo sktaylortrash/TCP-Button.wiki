@@ -35,7 +35,8 @@
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/GUTpaY1YaXo/0.jpg)](http://www.youtube.com/watch?v=GUTpaY1YaXo "How to install ArduinoJson")
 ### Bounce2
 **DOWNLOAD**
-Download the latest version (version 2) here : https://github.com/thomasfredericks/Bounce2/archive/master.zip<br>
+* Download the latest version (version 2) here: https://github.com/thomasfredericks/Bounce2/archive/master.zip<br>
+
 **INSTALL/IMPORT**
 * From the menu choose Sketch -> Include Library -> Add .zip Library
 * Browse to where you downloaded the file above and click Open
