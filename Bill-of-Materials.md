@@ -3,7 +3,7 @@
 1. ESP8266 based device: The offical Amica produced NodeMCU V2 as pictured was used for all testing: [http://amzn.to/2mUXJZh](http://amzn.to/2mUXJZh)
 
 [![Imgur](https://i.imgur.com/NAeLlJM.png)![Imgur](https://i.imgur.com/IzlJZnr.png)](http://amzn.to/2mUXJZh)
-> I have also heard good things about the Geekcreit unit from Banggood.com: http://bit.ly/2DqFqFG
+> I have also heard good things about the Geekcreit unit from Banggood.com: http://bit.ly/2FYKP4z
 
 2. Momentary Push Button: This is not a switch in the traditional sense that it flips to an on/off position but rather a button.
     1. For consistency of look as all my home switches are of the decora style I followed the instructions in this video
